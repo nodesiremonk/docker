@@ -28,7 +28,7 @@ server {
 
         # Need to create DH parameters file by: openssl dhparam 2048 -out /etc/nginx/cert/dhparam.pem
         #ssl_dhparam /etc/nginx/cert/dhparam.pem;
-        #ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+        #ssl_protocols TLSv1.2 TLSv1.3;
 
         # Enable OCSP stapling, need to generate .crt first
         #ssl_stapling on;
